@@ -145,3 +145,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', '%s bruker(e) funnet');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'Ingen slik bruker');
+
+// ---- scaffolded for [norwegian] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'E-postadressen er ikke gyldig');

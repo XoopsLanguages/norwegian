@@ -57,3 +57,9 @@ define('_OXYGEN_HELP_DESC_3', 'Hvis du trenger mer hjelp og informasjon for å b
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Composer-pakker');
 
+
+// ---- scaffolded for [norwegian] from english/htdocs/modules/system/themes/default/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Redigeringsprogrammer');
+define('_OXYGEN_DARK_MODE', 'Mørk modus');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Ingen publisert sikkerhetsmelding gjelder for en installert versjon (sjekket med Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Sjekk av sikkerhetsmeldinger er ikke tilgjengelig.');

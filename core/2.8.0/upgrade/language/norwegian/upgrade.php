@@ -37,3 +37,6 @@ define('_CONTINUE', 'Fortsett');
 define('XOOPS_ERROR_ENCOUNTERED', 'Feil');
 define('XOOPS_ERROR_SEE_BELOW', 'Se nedenfor for meldinger.');
 define('_FILE_ACCESS_ERROR', 'Fikk ikke tilgang til filen %s');
+
+// ---- scaffolded for [norwegian] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Veksle navigasjon');

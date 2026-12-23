@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [norwegian] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Vis passord');
+define('_HIDE_PASSWORD', 'Skjul passord');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Kontoen ble ikke lagret: nåværende nivå kunne ikke leses. Prøv igjen.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Kontoen ble ikke aktivert: de husket enhetene kunne ikke glemmes. Prøv igjen.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Kontoen ble ikke lagret: nivået ble endret av noen andre i mellomtiden. Last kontoen på nytt og prøv igjen.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Kontoen kunne ikke lagres.');

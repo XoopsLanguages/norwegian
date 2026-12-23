@@ -208,3 +208,12 @@ define('_WEBSITE_CENSOR_REPLACE', 'OOPS');
 // 2.7.1
 define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
 define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+// ---- scaffolded for [norwegian] from english/htdocs/install/language/english/install.php ----
+define('ADMIN_SHOW_PASSWORDS', 'Vis passord');
+define('ADMIN_HIDE_PASSWORDS', 'Skjul passord');
+define('ERR_PASSWORD_CHARACTER', 'Passordet inneholder et tegn som ikke kan brukes.');
+define('TOGGLE_NAVIGATION', 'Veksle navigasjon');
+
+// XOOPS 2.8.0
+define('ERR_LIBRARIES_NOT_INSTALLED', 'XOOPS-bibliotekene er ikke installert i denne mappen: vendor/autoload.php eller XMF-biblioteket mangler. Bruk utgivelsespakken, som inneholder dem, eller kjør "composer install" i rotmappen til kildekoden.');

@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>Beklager, Flash (.swf)-filer støttes ikke lenger.
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Logget ut av annonsepanelet');
+
+// ---- scaffolded for [norwegian] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Logge ut av bannerklientområdet?');
+define('_BANNERS_LOGGED_OUT', 'Du har logget ut av bannerklientområdet.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Sende statistikken for banner %d til e-postadressen på kontoen din?');

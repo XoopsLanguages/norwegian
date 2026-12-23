@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Deaktiver kommentarer');
 define('_CM_USER', 'Navn');
 define('_CM_EMAIL', 'E-post');
 define('_CM_URL', 'Nettsted');
+
+// ---- scaffolded for [norwegian] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Kommentaren kunne ikke lagres.');

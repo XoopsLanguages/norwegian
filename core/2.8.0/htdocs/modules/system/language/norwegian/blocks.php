@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Blokk 'Waiting Contents' er utd
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Blokkhøyde (linjer)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Språk');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Språkvisning');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Flaggrutenett');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Flagg og språkenes egne navn');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Bare språkenes egne navn');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Nedtrekksliste');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Kolonner (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Flaggbredde i piksler (16–48)');

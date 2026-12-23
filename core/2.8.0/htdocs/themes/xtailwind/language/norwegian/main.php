@@ -37,3 +37,33 @@ define('THEME_INBOX_LINK', 'Klikk her for å se innboksen din!');
 
 // Toolbar
 define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'Rediger denne blokken');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'Blokkredigering');
+define('THEME_TOOLBAR_SETTINGS', 'Innstillinger');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'Systemkonfigurasjon');
+define('THEME_TOOLBAR_PREFERENCES', 'Preferanser');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'Systemmodul');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'Generelle innstillinger');
+define('THEME_TOOLBAR_MENUS', 'Menyer');
+define('THEME_TOOLBAR_LANGUAGES', 'Språk');
+define('THEME_TOOLBAR_TOOLS', 'Verktøy');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'Systemalternativer');
+define('THEME_TOOLBAR_MODULES', 'Moduler');
+define('THEME_TOOLBAR_BLOCKS', 'Blokker');
+define('THEME_TOOLBAR_TEMPLATES', 'Maler');
+define('THEME_TOOLBAR_MAINTENANCE', 'Vedlikehold');
+define('THEME_TOOLBAR_DEBUGMODE', 'Feilsøkingsmodus');
+define('THEME_TOOLBAR_THIS_MODULE', 'Denne modulen');
+define('THEME_TOOLBAR_USER_TOOLS', 'Bruker');
+define('THEME_TOOLBAR_USERS', 'Brukere');
+define('THEME_TOOLBAR_GROUPS', 'Grupper');
+define('THEME_TOOLBAR_RANKS', 'Rangeringer');
+define('THEME_TOOLBAR_FIND', 'Søk');
+define('THEME_TOOLBAR_MAIL', 'E-post');
+define('THEME_TOOLBAR_COMMENTS', 'Kommentarer');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'Bilde');
+define('THEME_TOOLBAR_IMAGES', 'Bilder');
+define('THEME_TOOLBAR_AVATARS', 'Avatarer');
+define('THEME_TOOLBAR_SMILIES', 'Smilefjes');
+define('THEME_TOOLBAR_BANNERS', 'Bannere');

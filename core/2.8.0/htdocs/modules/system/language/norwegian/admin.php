@@ -70,3 +70,7 @@ define('_AM_SYSTEM_USAGE', 'Bruk');
 define('_AM_SYSTEM_ACTIVE', 'Aktiv');
 define('_AM_SYSTEM_MENUS', 'Menyer');
 define('_AM_SYSTEM_MENUS_DESC', 'Administrer nettstedsnavigasjonsmenyer');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'Språk');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'Administrer installerte språkinnstillinger for grensesnittet, status for språkpakker og nettstedets egne oversettelser.');

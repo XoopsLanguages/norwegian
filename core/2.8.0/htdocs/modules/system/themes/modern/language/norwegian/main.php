@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Lenker');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Elementer');
+
+// ---- scaffolded for [norwegian] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Ingen publisert sikkerhetsmelding gjelder for en installert versjon (sjekket med Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Sjekk av sikkerhetsmeldinger er ikke tilgjengelig.');

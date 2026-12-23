@@ -123,3 +123,21 @@ define('_US_DESCRIPTIONMAX', 'Maksimal lengde: %s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Er du sikker på at du vil logge ut?');
+
+// ---- scaffolded for [norwegian] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'Passordet inneholder et tegn som ikke kan brukes.');
+define('_US_PWDTOOLONG', 'Passordet overskrider maksimal lengde.');
+define('_US_FORGETDEVICES', 'Glem husket enheter');
+define('_US_FORGETDEVICES_CONFIRM', 'Skal alle enheter som husker denne kontoen slutte å logge inn automatisk? Hver enhet vil be om passordet ditt neste gang. Økter som allerede er åpne på andre enheter forblir åpne til de avsluttes; bytt passord for å avslutte dem også.');
+define('_US_FORGETDEVICES_DONE', 'De husket enhetene dine er glemt. Hver enhet vil be om passordet ditt neste gang.');
+define('_US_FORGETDEVICES_FAILED', 'De husket enhetene dine kunne ikke glemmes. Prøv igjen senere.');
+define('_US_REMEMBER_NOT_CLEARED', 'En husket innlogging på denne enheten kunne ikke fjernes på serveren. Eieren kan stoppe den med «Glem husket enheter» i kontoinnstillingene sine.');
+define('_US_LOGOUT_UNCONFIRMED', 'Denne enheten er logget ut, men nettstedet kunne ikke bekrefte at den husket innloggingen ble avbrutt. Hvis du tror at informasjonskapselen er kopiert, bruk «Glem husket enheter» eller bytt passord.');
+define('_US_REMEMBER_NOT_SAVED', 'Du er logget inn, men denne enheten kunne ikke huskes. Du blir bedt om passordet ditt neste gang.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Administrator');
+define('_US_GROUP_USERS', 'Registrerte brukere');
+define('_US_GROUP_ANONYMOUS', 'Anonyme brukere');
+define('_US_LANGUAGE', 'Språk');
+define('_US_LANGUAGE_DESC', 'Velg språket som skal brukes for kontoen din.');

@@ -11,7 +11,7 @@ define('_AM_TH_agent', 'AGENT');
 define('_AM_TH_TYPE', 'type');
 define('_AM_TH_DESCRIPTION', 'Beskrivelse');
 define('_AM_TH_BADIPS','Dårlige IP-er<br><br><span style="font-weight:normal;">Skriv hver IP en linje<br>blank betyr at alle IP-er er tillatt</span>');
-define('_AM_TH_GROUP1IPS','Tillatte IP-er for gruppe=1<br><br><span style="font-weight:normal;">Skriv hver IP en linje.<br>192.168. betyr 192.168.*<br>blank betyr at alle IP-er er tillatt</span>');
+define('_AM_TH_GROUP1IPS','Tillatte IP-adresser for gruppe=1<br><br><span style="font-weight:normal;">Skriv inn én adresse eller ett prefiks per linje. Prefikser slutter med punktum eller kolon (192.168. eller 2001:db8:).<br>Ta med din nåværende IP, eller la feltet stå tomt for å tillate alle IP-adresser.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Kompakt logg');
 define('_AM_BUTTON_COMPACTLOG', 'Gjør den kompakt!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Duplikerede (IP-adresser, type) vil bli fjernet');
@@ -69,3 +69,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Siste time');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [norwegian] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Ingen av listene ble lagret. Angi gyldige adresser eller prefikser for gruppe 1 som inkluderer din nåværende IP, eller la feltet stå tomt for å tillate alle IP-adresser.');
