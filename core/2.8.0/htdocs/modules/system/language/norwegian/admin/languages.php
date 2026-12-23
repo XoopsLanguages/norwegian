@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Flagg (valgfritt)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Automatisk flagg (basert på språk)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Et flagg tildeles automatisk. Velg en lokal PNG fra bilder/flagg for å overstyre den, eller fjern filnavnet for å gjenopprette det automatiske valget.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Et flagg tildeles automatisk. Velg et annet fra images/flags, eller det automatiske flagget for å gå tilbake.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Last ned resultater');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Lastet ned og installert');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP sendt til nettleseren (ikke installert)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', '%d kildefiler oppdatert. Kildesikke
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Forhåndsvisning av kode');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Filtrer etter språknavn eller kode');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Valgt (inkludert skjulte rader):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Vis nye besøkende språket i nettleseren deres, hvis det er aktivert her');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'Ellers ser nye besøkende standardspråket. Språkblokken og språket i brukerprofilen har alltid forrang.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Tøm oversettelsesbufferen');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Oppdater oversettelser etter manuelle redigeringer. Tømmer også all gjengitt Smarty-utdatabuffer.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Oversettelse og gjengitt Smarty-utdatabuffer slettet.');
